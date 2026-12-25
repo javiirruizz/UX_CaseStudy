@@ -6,7 +6,7 @@ Prácticas Diseño Interfaces de Usuario
 * Sala de la Fama [DIU Hall of fame](https://github.com/mgea/DIU/tree/master/hall_of_fame) donde se pueden encontrar Case Study destacados de otros años.
 
 
-
+ 
 
 Actualizado: 14/01/2026
 
